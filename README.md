@@ -7,4 +7,4 @@ Je suis le DSI de la [Junior EPITA Conseil Technologies](https://github.com/ject
 🇬🇧 Hi, I'm Leo !
 I loove tinkering with computers : Windows, Linux, (breaking PCs 😅)   
 I live in Lyon, France and I'm a student at EPITA Lyon.
-I am the CIO of [Junior EPITA Conseil Technologies](https://github.com/ject-epita), I have been in charge of our tools, servers and services since November 2024.
+I am the CTO of [Junior EPITA Conseil Technologies](https://github.com/ject-epita), I have been in charge of our tools, servers and services since November 2024.
